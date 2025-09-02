@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flask + Tailwind Template</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-gray-50 flex flex-col min-h-screen font-sans">
+
+    <!-- Navbar -->
+    <nav class="bg-gradient-to-r from-indigo-600 to-purple-600 text-white shadow-lg">
+        <div class="container mx-auto flex justify-between items-center py-4 px-6">
+            <h1 class="text-2xl font-bold">My Flask App</h1>
+            <ul class="flex space-x-6 font-medium">
+                <li><a href="/" class="hover:text-yellow-300 transition">Home</a></li>
+                <li><a href="#about" class="hover:text-yellow-300 transition">About</a></li>
+                <li><a href="#contact" class="hover:text-yellow-300 transition">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="bg-indigo-50 py-16">
+        <div class="container mx-auto flex flex-col md:flex-row items-center justify-between px-6">
+            <div class="max-w-lg mb-10 md:mb-0">
+                <h2 class="text-5xl font-extrabold text-gray-800 mb-6 leading-tight">
+                    Build Smarter with Flask + Tailwind
+                </h2>
+                <p class="text-lg text-gray-600 mb-8">
+                    Create modern, responsive, and elegant apps quickly. Minimal effort, maximum results.
+                </p>
+                <a href="#contact"
+                    class="bg-gradient-to-r from-indigo-600 to-purple-600 text-white px-8 py-3 rounded-2xl font-semibold shadow hover:shadow-xl hover:opacity-90 transition">
+                    Get Started
+                </a>
+            </div>
+            <div class="w-full md:w-1/2">
+                <img src="https://static.vecteezy.com/system/resources/thumbnails/038/032/485/small/ai-generated-panther-high-quality-image-free-photo.jpg"
+                    alt="Hero Image" class="rounded-2xl shadow-xl w-full object-cover">
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="about" class="py-16 bg-white">
+        <div class="container mx-auto text-center px-6">
+            <h2 class="text-4xl font-bold text-gray-800 mb-12">Why Choose Us?</h2>
+            <div class="grid md:grid-cols-3 gap-10">
+                <div class="p-8 bg-gradient-to-b from-indigo-50 to-white rounded-2xl shadow hover:shadow-xl transition">
+                    <img src="https://picsum.photos/100/100?random=2" alt="Fast"
+                        class="mx-auto mb-6 rounded-full shadow-md">
+                    <h3 class="text-2xl font-semibold mb-3">⚡ Fast</h3>
+                    <p class="text-gray-600">Super quick development with Flask + Tailwind.</p>
+                </div>
+                <div class="p-8 bg-gradient-to-b from-indigo-50 to-white rounded-2xl shadow hover:shadow-xl transition">
+                    <img src="https://picsum.photos/100/100?random=3" alt="Responsive"
+                        class="mx-auto mb-6 rounded-full shadow-md">
+                    <h3 class="text-2xl font-semibold mb-3">📱 Responsive</h3>
+                    <p class="text-gray-600">Looks great on mobile, tablet, and desktop.</p>
+                </div>
+                <div class="p-8 bg-gradient-to-b from-indigo-50 to-white rounded-2xl shadow hover:shadow-xl transition">
+                    <img src="https://picsum.photos/100/100?random=4" alt="Secure"
+                        class="mx-auto mb-6 rounded-full shadow-md">
+                    <h3 class="text-2xl font-semibold mb-3">🔒 Secure</h3>
+                    <p class="text-gray-600">Safe backend powered by Flask security.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Form -->
+    <main id="contact" class="flex-grow container mx-auto p-6">
+        <div class="bg-white shadow-2xl rounded-2xl p-10 max-w-xl mx-auto">
+            <h2 class="text-3xl font-bold text-gray-800 mb-8 text-center">
+                Contact Us
+            </h2>
+            <form class="space-y-5">
+                <div>
+                    <label class="block text-gray-700 font-medium">Name</label>
+                    <input type="text" placeholder="Enter your name"
+                        class="w-full p-4 border rounded-xl focus:ring-2 focus:ring-purple-500 outline-none">
+                </div>
+                <div>
+                    <label class="block text-gray-700 font-medium">Email</label>
+                    <input type="email" placeholder="Enter your email"
+                        class="w-full p-4 border rounded-xl focus:ring-2 focus:ring-purple-500 outline-none">
+                </div>
+                <div>
+                    <label class="block text-gray-700 font-medium">Message</label>
+                    <textarea rows="4" placeholder="Type your message..."
+                        class="w-full p-4 border rounded-xl focus:ring-2 focus:ring-purple-500 outline-none"></textarea>
+                </div>
+                <button type="submit"
+                    class="w-full bg-gradient-to-r from-indigo-600 to-purple-600 text-white py-3 rounded-xl font-semibold shadow hover:shadow-lg transition">
+                    Send Message
+                </button>
+            </form>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-gray-300 text-center py-6 mt-10">
+        <p>&copy; 2025 My Flask App. All rights reserved.</p>
+    </footer>
+
+</body>
+
+</html>
